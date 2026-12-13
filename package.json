@@ -6,13 +6,15 @@
   "scripts": {
     "dev": "astro dev",
     "build": "astro build",
-    "preview": "astro preview"
+    "preview": "astro preview",
+    "deploy": "cf deploy ./dist"
   },
   "dependencies": {
     "astro": "^4.0.0"
   },
   "devDependencies": {
     "@evanpurkhiser/oxc-config": "^0.28.0",
+    "cf": "1.1.0",
     "oxfmt": "^0.47.0",
     "oxlint": "^1.62.0"
   },
